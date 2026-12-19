@@ -1,10 +1,10 @@
 # 工作流名称，会显示在 GitHub 仓库的 Actions 页面
 name: Release
 
-# 触发条件：代码 push 到 main 分支时运行这个工作流
+# 触发条件：代码 push 到 master 分支时运行这个工作流
 on:
   push:
-    branches: [main]   # 如果你的默认分支其实是 master，这里要改成 master
+    branches: [master] # 与远端 NEXINEW/main.git 的实际分支名保持一致
 
 # 赋予这个工作流里的任务（job）的权限
 permissions:
